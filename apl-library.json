@@ -1,0 +1,20 @@
+{
+  "name": "pytickersymbols",
+  "package": "pytickersymbols",
+  "version": "1.0.0",
+  "title": "مكتبة pytickersymbols للغة APL",
+  "description": "مكتبة pytickersymbols للغة APL. كلمات عربية للغة APL تلف حزمة pytickersymbols.",
+  "entry": "pytickersymbols_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytickersymbols"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytickersymbols"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytickersymbols"
+}
